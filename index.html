@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard Variant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&family=Spectral:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+</head>
+<body id="body" class="clear">
+  <main class="shell">
+    <section class="panel">
+      <div class="search-row">
+        <label class="field">
+          <span class="label">City</span>
+          <input id="cityInput" type="text" placeholder="e.g., Mumbai" autocomplete="off" />
+        </label>
+        <button id="searchBtn" type="button">Check</button>
+      </div>
+      <div id="status" class="status">Type a city to begin.</div>
+
+      <div class="weather-card" aria-live="polite">
+        <div class="left">
+          <h2 id="city">—</h2>
+          <div id="desc" class="desc">—</div>
+          <div id="temp" class="temp">—</div>
+        </div>
+        <div class="right">
+          <img id="icon" alt="Weather icon" />
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">Humidity</span>
+          <span id="humidity" class="stat-value">—</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Wind</span>
+          <span id="wind" class="stat-value">—</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
